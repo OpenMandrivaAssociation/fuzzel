@@ -10,6 +10,7 @@ Source0:        https://codeberg.org/dnkl/fuzzel/archive/%{version}/%{name}-%{ve
 BuildRequires:  meson >= 0.58
 BuildRequires:  tllist-static
 BuildRequires:  resvg-devel
+BuildRequires:	resvg-devel
 BuildRequires:  pkgconfig(cairo)
 BuildRequires:  pkgconfig(fcft) >= 3.0.0
 BuildRequires:  pkgconfig(fontconfig)
@@ -23,6 +24,8 @@ BuildRequires:  pkgconfig(wayland-cursor)
 BuildRequires:  pkgconfig(wayland-protocols)
 BuildRequires:  pkgconfig(wayland-scanner)
 BuildRequires:  pkgconfig(xkbcommon)
+
+Requires:	%{_lib}resvg
  
 %description
 Fuzzel is a Wayland-native application launcher, similar to rofi's drun mode.
